@@ -11,6 +11,6 @@
 
 [![Firefox Network Tab](https://raw.githubusercontent.com/craigfrancis/dev-security/master/resources/Alternatives/Firefox/security-panel.png)](https://raw.githubusercontent.com/craigfrancis/dev-security/master/resources/Alternatives/Firefox/security-panel.png)
 
-Does show certificate information, and protocol versions.
+Does show certificate information, protocol versions, and pushes HSTS/HPKP.
 
-Does not list and validates revocation information, or push additional features.
+Does not list and validates revocation information (CRL/OCSP), or push additional features (e.g. OCSP stapling or TLS sessions).
