@@ -1,0 +1,14 @@
+- Certificate information (especially start/end date), in an easy to view format.
+- Protocol versions (e.g. SSLv3 and POODLE).
+- Lists and validates revocation information.
+- Push (or reward) additional features, such as Forward Secrecy, Sessions, OCSP stapling.
+
+---
+
+Currently being implemented in Firefox:
+
+![Firefox Network Tab](https://raw.githubusercontent.com/craigfrancis/dev-security/master/resources/Alternatives/Firefox/security-panel.png)
+
+Does show certificate information, and protocol versions.
+
+Does not list and validates revocation information, or push additional features.
