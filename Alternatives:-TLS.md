@@ -5,7 +5,7 @@
 
 ---
 
-Currently being implemented in Firefox:
+## Firefox:
 
 ![Firefox Network Tab](https://raw.githubusercontent.com/craigfrancis/dev-security/master/resources/Alternatives/Firefox/security-panel.png)
 
