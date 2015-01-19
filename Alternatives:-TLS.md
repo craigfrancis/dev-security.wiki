@@ -5,9 +5,9 @@
 
 ---
 
-## Firefox:
+## Firefox
 
-![Firefox Network Tab](https://raw.githubusercontent.com/craigfrancis/dev-security/master/resources/Alternatives/Firefox/security-panel.png)
+[![Firefox Network Tab](https://raw.githubusercontent.com/craigfrancis/dev-security/master/resources/Alternatives/Firefox/security-panel.png)](https://raw.githubusercontent.com/craigfrancis/dev-security/master/resources/Alternatives/Firefox/security-panel.png)
 
 Does show certificate information, and protocol versions.
 
